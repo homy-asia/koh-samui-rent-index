@@ -2,17 +2,17 @@
 
 Median monthly asking rents on Koh Samui, Thailand, by district and number of bedrooms. One CSV file per month, published by [Homy Asia](https://homy.asia/en/prices/?utm_source=github&utm_medium=referral&utm_campaign=rent-index).
 
-**Latest: December 2026**, computed on 19 December 2026 from 989 rental listings with a monthly price.
+**Latest: December 2026**, computed on 21 December 2026 from 998 rental listings with a monthly price.
 
 ## Whole island, December 2026
 
 | Size | Median, THB/month | Listings | Middle half, THB |
 |---|---:|---:|---|
-| All | 45,000 | 989 | 22,800–90,000 |
-| Studio or 1 bedroom | 20,000 | 216 | 15,000–28,000 |
-| 2 bedrooms | 40,000 | 281 | 28,000–60,000 |
-| 3 bedrooms | 90,000 | 282 | 66,000–120,000 |
-| 4+ bedrooms | 130,000 | 96 | 100,000–220,000 |
+| All | 45,000 | 998 | 23,000–90,000 |
+| Studio or 1 bedroom | 20,000 | 218 | 15,000–29,000 |
+| 2 bedrooms | 38,000 | 288 | 25,000–63,000 |
+| 3 bedrooms | 90,000 | 282 | 65,000–120,000 |
+| 4+ bedrooms | 130,000 | 99 | 100,000–220,000 |
 
 "Middle half" is the range from the 25th to the 75th percentile of asking prices.
 
@@ -20,22 +20,22 @@ Median monthly asking rents on Koh Samui, Thailand, by district and number of be
 
 | District | Listings | All | Studio or 1 bed | 2 bed | 3 bed | 4+ bed |
 |---|---:|---:|---:|---:|---:|---:|
-| Maenam | 161 | 38,000 | 20,000 | 37,500 | 80,000 | 132,500 |
-| Chaweng | 135 | 45,000 | 16,000 | 50,000 | 100,000 | 120,000 |
-| Lamai | 131 | 65,000 | 25,500 | 49,500 | 95,000 | 140,000 |
-| Bophut | 120 | 45,000 | 22,800 | 40,000 | 110,000 | 130,000 |
-| Bangrak | 69 | 45,000 | 25,000 | 45,000 | 95,000 | — |
-| Plai Laem | 52 | 65,000 | 23,000 | 40,000 | 75,000 | 160,000 |
-| Lipa Noi | 43 | 25,000 | 12,000 | 21,000 | 70,000 | — |
-| Bang Por | 41 | 90,000 | 25,000 | 19,000 | 130,000 | 150,000 |
-| Taling Ngam | 41 | 35,000 | 17,000 | 42,000 | 43,000 | — |
-| Ban Tai | 28 | 39,000 | 17,000 | 38,000 | 125,000 | — |
-| Chaweng Noi | 27 | 135,000 | — | 105,000 | 135,000 | 137,500 |
-| Choeng Mon | 19 | 85,000 | — | 55,000 | 100,000 | 99,000 |
-| Hua Thanon | 17 | 23,000 | 15,000 | 55,000 | — | — |
-| Na Muang | 17 | 35,000 | 18,500 | — | — | — |
-| Nathon | 15 | 23,000 | — | 24,000 | — | — |
-| Bang Kao | 9 | 50,000 | — | — | — | — |
+| Maenam | 159 | 38,000 | 20,000 | 37,000 | 79,000 | 132,500 |
+| Chaweng | 141 | 38,000 | 17,000 | 50,000 | 94,500 | 120,000 |
+| Lamai | 130 | 70,000 | 25,500 | 50,000 | 95,000 | 135,000 |
+| Bophut | 115 | 45,000 | 25,000 | 42,500 | 110,000 | 130,000 |
+| Bangrak | 69 | 45,000 | 27,000 | 34,000 | 90,500 | — |
+| Plai Laem | 51 | 70,000 | 23,000 | 40,000 | 90,000 | 150,000 |
+| Bang Por | 43 | 90,000 | 25,000 | 20,000 | 130,000 | 150,000 |
+| Lipa Noi | 41 | 25,000 | 12,000 | 21,000 | 70,000 | — |
+| Taling Ngam | 39 | 35,000 | 17,000 | 42,000 | 40,500 | — |
+| Ban Tai | 30 | 39,000 | 17,000 | 38,000 | 125,000 | — |
+| Chaweng Noi | 30 | 132,500 | — | 100,000 | 150,000 | 137,500 |
+| Choeng Mon | 20 | 87,500 | — | 55,000 | 100,000 | 104,500 |
+| Hua Thanon | 18 | 24,000 | 15,000 | 55,000 | — | — |
+| Nathon | 18 | 24,000 | — | 24,000 | — | — |
+| Na Muang | 17 | 35,000 | 18,000 | 35,000 | — | — |
+| Bang Kao | 10 | 51,000 | — | — | — | — |
 
 A dash means the cell has fewer than 5 listings, so no figure is shown.
 
